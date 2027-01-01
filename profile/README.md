@@ -2,7 +2,7 @@
 
 **Backend QA Automation Engineer (Java) | SDET**
 
-I am a Quality Assurance Engineer with a solid background in manual testing and commercial experience in Java backend development. I specialize in testing REST APIs, microservices, and relational databases. Understanding backend architecture from the inside helps me design reliable test frameworks and catch complex integration bugs early.
+Я инженер по тестированию ПО (QA Engineer) с опытом ручного тестирования и практическим опытом Java backend-разработки. Имею опыт тестирования REST API, монолитных приложений и реляционных баз данных. Понимание backend-архитектуры и принципов работы приложения изнутри помогает мне разрабатывать эффективные автотесты, проверять взаимодействие компонентов системы и выявлять сложные интеграционные дефекты.
 
 ---
 
