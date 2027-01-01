@@ -30,9 +30,10 @@
 
 ### 📌 Featured Projects
 
-* **[covenant-code-crm-service](https://github.com)** — Backend microservice for a CRM system built with Java and Spring Boot. Implemented REST API endpoints, business logic, and database interactions.
-* **[covenant-code-landing-service](https://github.com)** — Backend service supporting landing page functionality and client requests processing.
-* **[сovenant-code-crm-service-kafka](https://github.com/ann-avilova/covenant-code-crm-service-kafka)** — Integration module exploring event-driven communication for the CRM backend.
+* **[covenant-code-crm-service](https://github.com/ann-avilova/covenant-code-crm-service)** — Backend CRM-системы, разработанный на Java и Spring Boot. Реализованы REST API, бизнес-логика и взаимодействие с базой данных.
+* **[covenant-code-landing-service](https://github.com/ann-avilova/covenant-code-landing-service)** —  Backend-сервис для обработки заявок клиентов, поступающих с посадочной страницы.
+* **[сovenant-code-crm-service-kafka](https://github.com/ann-avilova/covenant-code-crm-service-kafka)** — Модуль интеграции, в котором исследуется событийное взаимодействие компонентов CRM-системы.
+* * **[demoqa-selenide-tests](https://github.com/ann-avilova/demoqa-selenide-tests)** — Проект автоматизации UI-тестирования веб-приложения DemoQA на Java и Selenide. Реализованы автотесты для проверки форм, элементов интерфейса и таблиц с использованием Page Object и Allure.
 
 ---
 
