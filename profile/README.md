@@ -32,7 +32,7 @@
 
 * **[covenant-code-crm-service](https://github.com)** — Backend microservice for a CRM system built with Java and Spring Boot. Implemented REST API endpoints, business logic, and database interactions.
 * **[covenant-code-landing-service](https://github.com)** — Backend service supporting landing page functionality and client requests processing.
-* **[covenant-code-crm-service-kafka](https://github.com-kafka)** — Integration module exploring event-driven communication for the CRM backend.
+* **[сovenant-code-crm-service-kafka](https://github.com/ann-avilova/covenant-code-crm-service-kafka)** — Integration module exploring event-driven communication for the CRM backend.
 
 ---
 
